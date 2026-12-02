@@ -11,7 +11,7 @@ public class AppTest {
             System.out.println("Test passed");
         }
         else{
-            throw new RuntimeException();
+            throw new RuntimeException("test failed");
         }
     }
     
