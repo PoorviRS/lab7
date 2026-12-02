@@ -15,7 +15,7 @@ pipeline{
         stage('test'){
             steps{
                 echo 'executing automated tests'
-                bat 'java -cp .AppTest'
+                bat 'java -cp . AppTest'
             }
         }
         stage('run application'){
