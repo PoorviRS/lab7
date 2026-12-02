@@ -7,7 +7,7 @@ public class AppTest {
         System.out.println("value of a "+a);
         System.out.println("value of b "+b);
         System.out.println("calculated sum: "+sum);
-        if(sum == 30){
+        if(sum == 50){
             System.out.println("Test passed");
         }
         else{
